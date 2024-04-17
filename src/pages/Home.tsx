@@ -66,7 +66,7 @@ export default function Home() {
 			<main className='bg-primary md:pt-[3.5rem] lg:pt-[5rem]'>
 				{/* into section */}
 				<Stack variant='wrapper'>
-					<div className='bg-grey rounded-[12px] px-[2rem] md:px-[2.5rem] py-[2.5rem] md:py-[3.5rem] lg:py-[5rem] flex items-center flex-wrap gap-[2rem] md:gap-[3rem] lg:gap-[5rem] justify-center'>
+					<div className='bg-grey flex-1 rounded-[12px] px-[2rem] md:px-[2.5rem] py-[2.5rem] md:py-[3.5rem] lg:py-[5rem] flex items-center flex-wrap gap-[2rem] md:gap-[3rem] lg:gap-[5rem] justify-center'>
 						<div className='flex-[4] flex justify-center md:max-w-[450px] basis-[250px]'>
 							<img
 								src={cashInApp.src}
@@ -109,7 +109,7 @@ export default function Home() {
 								Learn more about <br /> Macroblocs
 							</h3>
 						</div>
-						<div className='flex-1 flex justify-end hidden'>
+						<div className='flex-1 flex justify-end max-[600px]:hidden'>
 							<AnimatedButton className='px-[1.5rem]'>
 								READ MORE
 							</AnimatedButton>
@@ -120,7 +120,7 @@ export default function Home() {
 						<div className='flex-1 basis-[385px]'>
 							<img
 								src={blog1.src}
-								className='w-full h-full object-cover max-w-[400px]'
+								className='lg:w-full h-full object-cover max-[1043px]:max-w-[400px]'
 								alt=''
 							/>
 						</div>
