@@ -15,7 +15,7 @@ const config: Config = {
 			success: '#3ABF38',
 			'light-70': '#F4F4F4',
 			subtle: '#BBBFC4',
-      subtlest: '#9DA1A9'
+			subtlest: '#9DA1A9',
 		},
 		backgroundColor: {
 			primary: '#12141d',
@@ -24,7 +24,7 @@ const config: Config = {
 		borderColor: {
 			grey: '#9DA1A9',
 			subtle: '#3B3F46',
-      primary: '#1872EB'
+			primary: '#1872EB',
 		},
 		extend: {},
 	},
@@ -38,6 +38,10 @@ const config: Config = {
 					'background-clip': 'text',
 					'-webkit-text-fill-color': 'transparent',
 					color: 'transparent',
+				},
+				'.bg-gradient': {
+					background:
+						'linear-gradient(to right, #1870ec, #196dec, #08c5e7)',
 				},
 				'.subtle-stroke-text': {
 					WebkitTextStroke: '1px #BBBFC4',

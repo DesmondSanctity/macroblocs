@@ -7,6 +7,7 @@ import ProcessCard from './ProcessCard';
 import BlogCard from './BlogCard';
 import Footer from './Footer';
 import Stack from './Stack';
+import Input from './Input';
 
 export {
 	Button as AnimatedButton,
@@ -18,4 +19,5 @@ export {
 	BlogCard,
 	Footer,
 	Stack,
+	Input,
 };
