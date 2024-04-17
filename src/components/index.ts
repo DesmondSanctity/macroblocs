@@ -8,6 +8,7 @@ import BlogCard from './BlogCard';
 import Footer from './Footer';
 import Stack from './Stack';
 import Input from './Input';
+import ValueCard from './ValueCard';
 
 export {
 	Button as AnimatedButton,
@@ -20,4 +21,5 @@ export {
 	Footer,
 	Stack,
 	Input,
+	ValueCard,
 };

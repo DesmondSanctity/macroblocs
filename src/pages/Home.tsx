@@ -63,14 +63,14 @@ export default function Home() {
 			</section>
 
 			{/* main section */}
-			<main className='bg-primary md:pt-[3.5rem] lg:pt-[5rem]'>
+			<main className='bg-primary pt-[2rem] md:pt-[3.5rem] lg:pt-[5rem]'>
 				{/* into section */}
 				<Stack variant='wrapper'>
 					<div className='bg-grey flex-1 rounded-[12px] px-[2rem] md:px-[2.5rem] py-[2.5rem] md:py-[3.5rem] lg:py-[5rem] flex items-center flex-wrap gap-[2rem] md:gap-[3rem] lg:gap-[5rem] justify-center'>
 						<div className='flex-[4] flex justify-center md:max-w-[450px] basis-[250px]'>
 							<img
 								src={cashInApp.src}
-                className='max-[840px]:max-w-[250px]'
+								className='max-[840px]:max-w-[250px]'
 								alt=''
 							/>
 						</div>
@@ -120,7 +120,10 @@ export default function Home() {
 						<div className='flex-1 basis-[385px]'>
 							<img
 								src={blog1.src}
-								className='lg:w-full h-full object-cover max-[1043px]:max-w-[400px]'
+								className='lg:w-full object-cover'
+								style={{
+									aspectRatio: '1/0.90',
+								}}
 								alt=''
 							/>
 						</div>
@@ -204,7 +207,7 @@ export default function Home() {
 				>
 					<div className='flex items-center'>
 						<div className='flex-1 flex flex-col'>
-							<SectionTitle title='OUR PROCESS' />
+							<SectionTitle title='OUR PROCESSES' />
 							<h3 className='max-w-[735px] text-[2rem] md:text-[2.75rem] lg:text-[3.5rem] leading-[120%] font-extrabold'>
 								The unique process that defines how we work
 							</h3>
@@ -234,7 +237,7 @@ export default function Home() {
 						<div className='flex items-center gap-[1rem]'>
 							<img
 								src={indicatorLeft.src}
-                className='hidden max-[410px]:hidden'
+								className='hidden max-[410px]:hidden'
 								alt=''
 							/>
 							<p className='text-sm lg:text-base gradient-text'>
@@ -242,7 +245,7 @@ export default function Home() {
 							</p>
 							<img
 								src={indicatorRight.src}
-                className='hidden max-[410px]:hidden'
+								className='hidden max-[410px]:hidden'
 								alt=''
 							/>
 						</div>
