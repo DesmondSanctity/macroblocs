@@ -1,0 +1,35 @@
+/* eslint-disable @next/next/no-img-element */
+import React from 'react';
+import blog2 from '@/assets/blog-2.jpg';
+import divider from '@/assets/divider.svg';
+
+export default function BlogCard() {
+	return (
+		<div className='lg:basis-[25vw] grow shrink-0 max-w-[400px] flex flex-col gap-[1.25rem] blog-card'>
+			<div
+				className='w-full blog-img'
+				style={{ aspectRatio: '1/0.72', overflow: 'hidden' }}
+			>
+				<img
+					src={blog2.src}
+					alt=''
+					loading='lazy'
+					className='object-cover w-full h-full transition-all duration-1000'
+				/>
+			</div>
+			<div className='flex flex-col gap-[0.875rem]'>
+				<h5 className='text-[1.25rem] font-medium leading-[150%] text-grey'>
+					How address clustering technology improves transparency
+				</h5>
+				<div className='flex items-center gap-[0.75rem]'>
+					<p className='text-sm text-gray'>Gideon Ogunkola</p>
+					<img
+						src={divider.src}
+						alt=''
+					/>
+					<p className='text-sm text-gray'>Mar 15, 2024</p>
+				</div>
+			</div>
+		</div>
+	);
+}
