@@ -7,7 +7,7 @@ export default function InfoScroll() {
 	const [content1Reiterate, setContent1Reiterate] = useState(false);
 	const [content2Reiterate, setContent2Reiterate] = useState(false);
 	return (
-		<section className='bg-grey py-[2.5rem] info-scroll-container my-[5rem]'>
+		<section className='bg-grey py-[1.75rem] md:py-[2.5rem] info-scroll-container md:my-[3rem] lg:my-[5rem]'>
 			<div
 				className={`${
 					content1Reiterate ? 'scroll-reverse' : 'scroll-forward'
@@ -16,27 +16,27 @@ export default function InfoScroll() {
 					setContent1Reiterate((prev) => !prev)
 				}
 			>
-				<h3 className='leading-[120%] text-[6.37rem] font-bold text-subtle whitespace-nowrap'>
+				<h3 className='leading-[120%] text-[3rem] md:text-[4.37rem] lg:text-[6.37rem] font-bold text-subtle whitespace-nowrap'>
 					Build and operate
 				</h3>
 
 				<img
 					src={polygon.src}
 					alt=''
-					className='mt-[0.5rem]'
+					className='mt-[0.5rem] max-[650px]:w-[1rem]'
 				/>
 
-				<h3 className='leading-[120%] text-[6.37rem] font-bold text-subtle whitespace-nowrap'>
+				<h3 className='leading-[120%] text-[3rem] md:text-[4.37rem] lg:text-[6.37rem] font-bold text-subtle whitespace-nowrap'>
 					Web 2 to web 3
 				</h3>
 
 				<img
 					src={polygon.src}
 					alt=''
-					className='mt-[0.5rem]'
+					className='mt-[0.5rem] max-[650px]:w-[1rem]'
 				/>
 
-				<h3 className='leading-[120%] text-[6.37rem] font-bold text-subtle whitespace-nowrap'>
+				<h3 className='leading-[120%] text-[3rem] md:text-[4.37rem] lg:text-[6.37rem] font-bold text-subtle whitespace-nowrap'>
 					Risk scoring
 				</h3>
 			</div>
@@ -49,27 +49,27 @@ export default function InfoScroll() {
 					setContent2Reiterate((prev) => !prev)
 				}
 			>
-				<h3 className='leading-[120%] text-[6.37rem] font-bold subtle-stroke-text whitespace-nowrap'>
+				<h3 className='leading-[120%] text-[3rem] md:text-[4.37rem] lg:text-[6.37rem] font-bold subtle-stroke-text whitespace-nowrap'>
 					Transaction Tracking
 				</h3>
 
 				<img
 					src={polygon.src}
 					alt=''
-					className='mt-[0.5rem]'
+					className='mt-[0.5rem] max-[650px]:w-[1rem]'
 				/>
 
-				<h3 className='leading-[120%] text-[6.37rem] font-bold subtle-stroke-text whitespace-nowrap'>
+				<h3 className='leading-[120%] text-[3rem] md:text-[4.37rem] lg:text-[6.37rem] font-bold subtle-stroke-text whitespace-nowrap'>
 					Address clustering
 				</h3>
 
 				<img
 					src={polygon.src}
 					alt=''
-					className='mt-[0.5rem]'
+					className='mt-[0.5rem] max-[650px]:w-[1rem]'
 				/>
 
-				<h3 className='leading-[120%] text-[6.37rem] font-bold subtle-stroke-text whitespace-nowrap'>
+				<h3 className='leading-[120%] text-[3rem] md:text-[4.37rem] lg:text-[6.37rem] font-bold subtle-stroke-text whitespace-nowrap'>
 					Build and operate
 				</h3>
 			</div>

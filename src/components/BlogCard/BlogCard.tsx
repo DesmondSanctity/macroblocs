@@ -5,7 +5,7 @@ import divider from '@/assets/divider.svg';
 
 export default function BlogCard() {
 	return (
-		<div className='lg:basis-[25vw] grow shrink-0 max-w-[400px] flex flex-col gap-[1.25rem] blog-card'>
+		<div className='basis-[250px] md:basis-[30vw] lg:basis-[25vw] grow md:max-w-[350px] max-w-[400px] lg:max-w-[400px] flex flex-col gap-[1rem] lg:gap-[1.25rem] blog-card'>
 			<div
 				className='w-full blog-img'
 				style={{ aspectRatio: '1/0.72', overflow: 'hidden' }}
@@ -17,8 +17,8 @@ export default function BlogCard() {
 					className='object-cover w-full h-full transition-all duration-1000'
 				/>
 			</div>
-			<div className='flex flex-col gap-[0.875rem]'>
-				<h5 className='text-[1.25rem] font-medium leading-[150%] text-grey'>
+			<div className='flex flex-col gap-[0.75rem] lg:gap-[0.875rem]'>
+				<h5 className='md:text-lg lg:text-[1.25rem] font-medium leading-[150%] text-grey'>
 					How address clustering technology improves transparency
 				</h5>
 				<div className='flex items-center gap-[0.75rem]'>

@@ -11,7 +11,12 @@ import ArrowDownActive from '@/assets/arrow-down-active.svg';
 
 export default function Header({ active }: { active: number }) {
 	return (
-		<nav className='sticky top-[1rem] mx-[1rem] h-[4.75rem] bg-[#00000033] lg:px-[6.25rem] flex items-center justify-between rounded-[12px]'>
+		<nav
+			className='sticky top-[1rem] mx-[1rem] h-[4.75rem] bg-[#00000033] md:px-[4.5rem] lg:px-[6.25rem] px-[1rem] flex items-center justify-between rounded-[12px]'
+			style={{
+				backdropFilter: 'blur(3px)',
+			}}
+		>
 			<img
 				alt=''
 				src={Logo.src}
@@ -19,7 +24,7 @@ export default function Header({ active }: { active: number }) {
 				className='w-[9rem]'
 			/>
 
-			<ul className='flex text-white list none gap-8'>
+			<ul className='text-white list none gap-8 hidden lg:flex'>
 				{nav.map((e, index) => {
 					return (
 						<li key={e.path}>
@@ -48,7 +53,7 @@ export default function Header({ active }: { active: number }) {
 												: ArrowDown.src
 										}
 										alt=''
-                    className='w-[1rem]'
+										className='w-[1rem]'
 									/>
 								)}
 							</Link>
@@ -57,7 +62,7 @@ export default function Header({ active }: { active: number }) {
 				})}
 			</ul>
 
-			<button className='w-[3rem] flex items-center justify-center h-[3rem] rounded-full bg-[#2D303599]'>
+			<button className='w-[2.5rem] md:w-[3rem] flex items-center justify-center h-[2.5rem] md:h-[3rem] rounded-full bg-[#2D303599]'>
 				<img
 					src={Menu.src}
 					alt=''

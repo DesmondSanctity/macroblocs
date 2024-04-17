@@ -22,6 +22,7 @@ import quote from '@/assets/testimonial-quote.svg';
 import avatar from '@/assets/avatar.jpg';
 import arrowRight from '@/assets/arrow-right-button.svg';
 import arrowLeft from '@/assets/arrow-left-button.svg';
+import { infoStats } from '@/data/info-stats';
 
 export default function Home() {
 	return (
@@ -30,7 +31,7 @@ export default function Home() {
 
 			{/* hero section */}
 			<section
-				className=' h-screen min-h-[700px] mt-[-4.75rem] flex'
+				className='h-screen min-h-[700px] max-h-[800px] mt-[-4.75rem] flex'
 				style={{
 					backgroundImage: `url('${bg.src}')`,
 					backgroundPosition: 'center',
@@ -38,14 +39,14 @@ export default function Home() {
 				}}
 			>
 				<div
-					className='flex-1 flex items-end justify-bottom lg:px-32 lg:py-12'
+					className='flex-1 flex items-end justify-bottom px-8 py-9 md:px-24 md:py-9 lg:px-32 lg:py-12'
 					style={{
 						background:
 							'linear-gradient(to bottom, #00000000, #000000CC)',
 					}}
 				>
-					<div className='flex flex-col gap-[1.5rem] max-w-[30.5rem]'>
-						<h2 className='text-[3.5rem] leading-[100%] font-extrabold text-white'>
+					<div className='flex flex-col gap-[1.2rem] md:gap-[1.5rem] max-w-[30.5rem]'>
+						<h2 className='text-[2.5rem] md:text-[3rem] lg:text-[3.5rem] leading-[100%] font-extrabold text-white'>
 							Our technology meets your needs
 						</h2>
 						<p className='text-lg font-medium text-white leading-[160%]'>
@@ -62,19 +63,20 @@ export default function Home() {
 			</section>
 
 			{/* main section */}
-			<main className='bg-primary lg:pt-[5rem]'>
+			<main className='bg-primary md:pt-[3.5rem] lg:pt-[5rem]'>
 				{/* into section */}
 				<Stack variant='wrapper'>
-					<div className='bg-grey rounded-[12px] px-[2.5rem] py-[5rem] flex items-center gap-[5rem] justify-center'>
-						<div className='flex-[4] max-w-[450px]'>
+					<div className='bg-grey flex-1 rounded-[12px] px-[2rem] md:px-[2.5rem] py-[2.5rem] md:py-[3.5rem] lg:py-[5rem] flex items-center flex-wrap gap-[2rem] md:gap-[3rem] lg:gap-[5rem] justify-center'>
+						<div className='flex-[4] flex justify-center md:max-w-[450px] basis-[250px]'>
 							<img
 								src={cashInApp.src}
+                className='max-[840px]:max-w-[250px]'
 								alt=''
 							/>
 						</div>
-						<div className='flex-[5] max-w-[500px] gap-[2rem] flex flex-col'>
+						<div className='flex-[5] md:max-w-[500px] gap-[1.5rem] md:gap-[2rem] flex flex-col basis-[310px]'>
 							<SectionTitle title='OUR FLAGSHIP PRODUCT' />
-							<h3 className='text-[2.81rem] font-extrabold leading-[120%] mt-[-0.75rem]'>
+							<h3 className='text-[1.5rem] md:text-[2rem] lg:text-[2.81rem] font-extrabold leading-[120%] mt-[-0.75rem]'>
 								9ja's first automated crypto-to-naira app
 							</h3>
 							<p className='text-base leading-[156%] text-subtle'>
@@ -98,31 +100,31 @@ export default function Home() {
 				{/* blog */}
 				<Stack
 					variant='wrapper'
-					className='flex flex-col gap-[3.125rem]'
+					className='flex flex-col gap-[2rem] md:gap-[3.125rem]'
 				>
 					<div className='flex items-center'>
 						<div className='flex-1 flex flex-col gap-[1.25rem]'>
 							<SectionTitle title='ABOUT US' />
-							<h3 className='max-w-[575px] text-[3.5rem] leading-[120%] font-extrabold'>
-								Learn more about Macroblocs
+							<h3 className='max-w-[575px] w-[fit-content] text-[2rem] md:text-[2.75rem] lg:text-[3.5rem] leading-[120%] font-extrabold'>
+								Learn more about <br /> Macroblocs
 							</h3>
 						</div>
-						<div className='flex-1 flex justify-end'>
+						<div className='flex-1 flex justify-end max-[600px]:hidden'>
 							<AnimatedButton className='px-[1.5rem]'>
 								READ MORE
 							</AnimatedButton>
 						</div>
 					</div>
 
-					<div className='flex items-center gap-[3.5rem]'>
-						<div className='flex-1'>
+					<div className='flex flex-wrap items-center gap-[2rem] md:gap-[3rem] lg:gap-[3.5rem]'>
+						<div className='flex-1 basis-[385px]'>
 							<img
 								src={blog1.src}
-								className='w-full h-full object-cover'
+								className='lg:w-full h-full object-cover max-[1043px]:max-w-[400px]'
 								alt=''
 							/>
 						</div>
-						<div className='flex-1'>
+						<div className='flex-1 basis-[385px]'>
 							<p className='text-subtle text-base leading-[156%]'>
 								Since our establishment in September 2022,
 								Macroblocs has been committed to crafting and
@@ -143,42 +145,20 @@ export default function Home() {
 						</div>
 					</div>
 
-					<div className='flex gap-[1rem] items-center justify-between'>
-						<div className='flex flex-col gap-0'>
-							<h3 className='text-[4.5rem] font-bold stroke-text leading-[normal]'>
-								02
-							</h3>
-							<p className='text-subtle text-lg mt-[-0.5rem]'>
-								Years of experience
-							</p>
-						</div>
-
-						<div className='flex flex-col gap-0'>
-							<h3 className='text-[4.5rem] font-bold stroke-text leading-[normal]'>
-								26
-							</h3>
-							<p className='text-subtle text-lg mt-[-0.5rem]'>
-								Projects done
-							</p>
-						</div>
-
-						<div className='flex flex-col gap-0'>
-							<h3 className='text-[4.5rem] font-bold stroke-text leading-[normal]'>
-								100%
-							</h3>
-							<p className='text-subtle text-lg mt-[-0.5rem]'>
-								Customer satisfaction
-							</p>
-						</div>
-
-						<div className='flex flex-col gap-0'>
-							<h3 className='text-[4.5rem] font-bold stroke-text leading-[normal]'>
-								16
-							</h3>
-							<p className='text-subtle text-lg mt-[-0.5rem]'>
-								Skilled professionals
-							</p>
-						</div>
+					<div className='flex gap-[1rem] flex-wrap items-center justify-between'>
+						{infoStats.map((e) => (
+							<div
+								key={Math.random()}
+								className='flex flex-col gap-0 basis-[40vw] md:basis-[250px]'
+							>
+								<h3 className='text-[2.5rem] md:text-[3.5rem] lg:text-[4.5rem] font-bold stroke-text leading-[normal]'>
+									{e.value}
+								</h3>
+								<p className='text-subtle text-sm md:text-base lg:text-lg mt-[-0.5rem]'>
+									{e.detail}
+								</p>
+							</div>
+						))}
 					</div>
 				</Stack>
 
@@ -193,11 +173,11 @@ export default function Home() {
 					<div className='flex items-center'>
 						<div className='flex-1 flex flex-col'>
 							<SectionTitle title='OUR SERVICES' />
-							<h3 className='max-w-[575px] text-[3.5rem] leading-[100%] font-extrabold'>
+							<h3 className='max-w-[575px] text-[2rem] md:text-[2.75rem] lg:text-[3.5rem] leading-[100%] font-extrabold'>
 								What we do
 							</h3>
 						</div>
-						<div className='flex-1 flex justify-end'>
+						<div className='flex-1 hidden md:flex justify-end'>
 							<AnimatedButton className='px-[1.5rem]'>
 								READ MORE
 							</AnimatedButton>
@@ -225,7 +205,7 @@ export default function Home() {
 					<div className='flex items-center'>
 						<div className='flex-1 flex flex-col'>
 							<SectionTitle title='OUR PROCESS' />
-							<h3 className='max-w-[735px] text-[3.5rem] leading-[120%] font-extrabold'>
+							<h3 className='max-w-[735px] text-[2rem] md:text-[2.75rem] lg:text-[3.5rem] leading-[120%] font-extrabold'>
 								The unique process that defines how we work
 							</h3>
 						</div>
@@ -248,35 +228,37 @@ export default function Home() {
 				{/* testimonials */}
 				<Stack
 					variant='wrapper'
-					className='flex flex-col gap-[3.5rem] items-center'
+					className='flex flex-col gap-[2.5rem] md:gap-[3.5rem] items-center'
 				>
 					<div className='flex flex-col items-center'>
 						<div className='flex items-center gap-[1rem]'>
 							<img
 								src={indicatorLeft.src}
+                className='hidden max-[410px]:hidden'
 								alt=''
 							/>
-							<p className='text-base gradient-text'>
+							<p className='text-sm lg:text-base gradient-text'>
 								TESTIMONIALS
 							</p>
 							<img
 								src={indicatorRight.src}
+                className='hidden max-[410px]:hidden'
 								alt=''
 							/>
 						</div>
-						<h3 className='max-w-[575px] text-[3.5rem] leading-[100%] font-extrabold'>
+						<h3 className='max-w-[575px] text-[2rem] md:text-[2.75rem] lg:text-[3.5rem] leading-[100%] font-extrabold'>
 							What our clients say
 						</h3>
 					</div>
 
-					<div className='lg:w-[49rem] lg:px-[5rem] lg:py-[3rem] rounded-[12px] bg-grey flex flex-col gap-[2rem]'>
+					<div className='lg:w-[49rem] md:w-[40rem] lg:px-[5rem] md:px-[3.5rem] px-[1.5rem] py-[1rem] md:py-[2rem] lg:py-[3rem] rounded-[12px] bg-grey flex flex-col gap-[1.5rem] md:gap-[2rem]'>
 						<img
 							src={quote.src}
-							className='w-[4.6rem]'
+							className='md:w-[3.6rem] lg:w-[4.6rem] w-[2.5rem]'
 							alt=''
 						/>
 
-						<p className='text-[1.25rem] leading-[160%]'>
+						<p className='text-base md:text-lg lg:text-[1.25rem] leading-[160%]'>
 							Working with Macrobloc has been an amazing
 							experience for our team at DevMade. They’ve made
 							transaction tracking very effective and productive.
@@ -286,32 +268,32 @@ export default function Home() {
 							<div className='flex gap-[0.75rem] items-center'>
 								<img
 									src={avatar.src}
-									className='border-primary border rounded-full w-[4.5rem] object-cover h-[4.5rem]'
+									className='border-primary border rounded-full md:w-[4.5rem] object-cover w-[3.75rem] h-[3.75rem] md:h-[4.5rem]'
 									alt=''
 								/>
 								<div className='flex flex-col'>
-									<h5 className='text-lg font-semibold'>
+									<h5 className='text-sm md:text-base lg:text-lg font-semibold'>
 										Gideon Ogunkola
 									</h5>
-									<p className='text-sm'>
+									<p className='text-xs md:text-sm'>
 										VP of Design at Agency
 									</p>
 								</div>
 							</div>
 
 							<div className='flex gap-[1.5rem] items-center'>
-								<button className='w-[3rem] h-[3rem] rounded-full border flex items-center justify-center'>
+								<button className='w-[2.5rem] h-[2.5rem] md:w-[3rem] md:h-[3rem] rounded-full border flex items-center justify-center'>
 									<img
 										src={arrowLeft.src}
-										className='w-[2rem]'
+										className='w-[1.5rem] md:w-[2rem]'
 										alt=''
 									/>
 								</button>
 
-								<button className='w-[3rem] h-[3rem] rounded-full border flex items-center justify-center'>
+								<button className='w-[2.5rem] h-[2.5rem] md:w-[3rem] md:h-[3rem] rounded-full border flex items-center justify-center'>
 									<img
 										src={arrowRight.src}
-										className='w-[2rem]'
+										className='w-[1.5rem] md:w-[2rem]'
 										alt=''
 									/>
 								</button>
@@ -328,11 +310,11 @@ export default function Home() {
 					<div className='flex items-center'>
 						<div className='flex-1 flex flex-col'>
 							<SectionTitle title='OUR BLOG' />
-							<h3 className='max-w-[575px] text-[3.5rem] leading-[100%] font-extrabold'>
+							<h3 className='max-w-[575px] text-[2rem] md:text-[2.75rem] lg:text-[3.5rem] leading-[100%] font-extrabold'>
 								News & Articles
 							</h3>
 						</div>
-						<div className='flex-1 flex justify-end'>
+						<div className='flex-1 hidden md:flex justify-end'>
 							<AnimatedButton className='px-[1.5rem]'>
 								BROWSE ALL ARTICLES
 							</AnimatedButton>
