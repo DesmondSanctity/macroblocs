@@ -8,14 +8,14 @@ import {
 	Stack,
 	AnimatedButton,
 	SectionTitle,
-	ProcessCard,
-  ValueCard,
+	ValueCard,
 } from '@/components';
 import blog1 from '@/assets/blog-1.jpg';
 import bg from '@/assets/bg-about.png';
 import vision from '@/assets/vision.jpg';
-import { processes } from '@/data/processes';
+import { infoStats } from '@/data/info-stats';
 import { values } from '@/data/values';
+import long1 from '@/assets/line-long-white.svg';
 
 export default function About() {
 	return (
@@ -36,19 +36,38 @@ export default function About() {
 							'linear-gradient(to bottom, rgba(18, 20, 29, 0.4), rgba(18, 20, 29, 0.6), rgba(18, 20, 29, 0.8), #12141d)',
 					}}
 				>
-					<div className='flex flex-col gap-[1.2rem] md:gap-[1.5rem] max-w-[30.5rem]'>
-						<h2 className='text-[2.5rem] md:text-[3rem] lg:text-[3.5rem] leading-[100%] font-extrabold text-white'>
-							Our technology meets your needs
+					<div className='flex flex-col gap-[1.2rem] md:gap-[1.5rem] w-full lg:pl-[7rem]'>
+						<div className='flex gap-[1rem] items-center w-[fit-content] mb-[-1rem]'>
+							<img
+								src={long1.src}
+                className='max-[417px]:hidden'
+								alt=''
+							/>
+							<h5 className='text-sm lg:text-base'>ABOUT US</h5>
+						</div>
+						<h2 className='text-[2.5rem] md:text-[3rem] lg:text-[3.5rem] leading-[120%] font-extrabold text-white max-w-[55rem]'>
+							We empower businesses to thrive in this era
 						</h2>
-						<p className='text-lg font-medium text-white leading-[160%]'>
-							Empower your business with data-driven solutions.
-							From transaction tracking to digital transformation
-							consulting, we've got you covered
-						</p>
-
-						<AnimatedButton className='px-[1.5rem] w-[fit-content]'>
-							EXPLORE OUR SERVICES
-						</AnimatedButton>
+						<div className='flex gap-[1rem] flex-wrap items-center justify-between'>
+							{infoStats.map((e) => (
+								<div
+									key={Math.random()}
+									className='flex flex-col gap-0 basis-[40vw] md:basis-[250px]'
+								>
+									<h3
+										className='text-[2.5rem] md:text-[3.5rem] lg:text-[4.5rem] font-bold stroke-text leading-[normal]'
+										style={{
+											WebkitTextStrokeColor: '#fff',
+										}}
+									>
+										{e.value}
+									</h3>
+									<p className='text-subtle text-sm md:text-base lg:text-lg mt-[-0.5rem]'>
+										{e.detail}
+									</p>
+								</div>
+							))}
+						</div>
 					</div>
 				</div>
 			</section>

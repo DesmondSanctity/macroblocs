@@ -12,7 +12,7 @@ import ArrowDownActive from '@/assets/arrow-down-active.svg';
 export default function Header({ active }: { active: number }) {
 	return (
 		<nav
-			className='sticky top-[1rem] mx-[1rem] h-[4.75rem] bg-[#00000033] md:px-[4.5rem] lg:px-[6.25rem] px-[1rem] flex items-center justify-between rounded-[12px]'
+			className='sticky top-[1rem] mx-[1rem] h-[4.75rem] z-[20] bg-[#00000033] md:px-[4.5rem] lg:px-[6.25rem] px-[1rem] flex items-center justify-between rounded-[12px]'
 			style={{
 				backdropFilter: 'blur(3px)',
 			}}
