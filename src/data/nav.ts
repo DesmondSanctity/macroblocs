@@ -24,7 +24,7 @@ export const nav: Array<{
 		],
 	},
 	{
-		path: '/products',
+		path: '/product',
 		title: 'PRODUCTS',
 		subnav: [
 			{ name: 'Service 1', path: '#services' },
