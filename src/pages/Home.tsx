@@ -12,7 +12,7 @@ import {
 	SectionTitle,
 	Stack,
 } from '@/components';
-import bg from '../../public/bg-hero.jpg';
+import bg from '../../public/macrobloc-video.gif';
 import cashInApp from '@/assets/cash-in-app.png';
 import blog1 from '@/assets/blog-1.jpg';
 import { processes } from '@/data/processes';
