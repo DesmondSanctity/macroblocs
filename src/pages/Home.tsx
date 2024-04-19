@@ -237,7 +237,7 @@ export default function Home() {
 						<div className='flex items-center gap-[1rem]'>
 							<img
 								src={indicatorLeft.src}
-								className='hidden max-[410px]:hidden'
+								className='max-[410px]:hidden'
 								alt=''
 							/>
 							<p className='text-sm lg:text-base gradient-text'>
@@ -245,7 +245,7 @@ export default function Home() {
 							</p>
 							<img
 								src={indicatorRight.src}
-								className='hidden max-[410px]:hidden'
+								className='max-[410px]:hidden'
 								alt=''
 							/>
 						</div>
