@@ -62,15 +62,15 @@ export default function Header({ active }: { active: number }) {
 				})}
 			</ul>
 
-			<div className='w-[2.5rem] md:w-[3rem] flex items-center justify-center h-[2.5rem] md:h-[3rem]'></div>
+			{/* <div className='w-[2.5rem] md:w-[3rem] flex items-center justify-center h-[2.5rem] md:h-[3rem]'></div> */}
 
-			{/* <button className='w-[2.5rem] md:w-[3rem] flex items-center justify-center h-[2.5rem] md:h-[3rem] rounded-full bg-[#2D303599]'>
+			<button className='lg:hidden w-[2.5rem] md:w-[3rem] flex items-center justify-center h-[2.5rem] md:h-[3rem] rounded-full bg-[#2D303599]'>
 				<img
 					src={Menu.src}
 					alt=''
 					className='w-[1.5rem]'
 				/>
-			</button> */}
+			</button>
 		</nav>
 	);
 }

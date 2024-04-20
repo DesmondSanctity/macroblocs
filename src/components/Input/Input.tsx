@@ -16,9 +16,9 @@ export default function Input({
 }: InputProps) {
 	return (
 		<div
-			className={`flex items-center relative shrink-0 ${
+			className={`flex items-center relative ${
 				flexBasis && `basis-[${flexBasis}]`
-			} ${flexGrow && `grow-[${flexGrow}]`}`}
+			} ${flexGrow && 'grow'}`}
 		>
 			<input
 				style={{
