@@ -123,11 +123,11 @@ export default function Footer() {
 					Copyright © 2024
 				</p>
 
-				<Link href={''}>
+				<Link href={'/terms'}>
 					<p className='text-subtlest text-sm'>Terms</p>
 				</Link>
 
-				<Link href={''}>
+				<Link href={'/privacy-policy'}>
 					<p className='text-subtlest text-sm'>Privacy policy</p>
 				</Link>
 			</Stack>
