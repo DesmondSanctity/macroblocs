@@ -1,6 +1,6 @@
 export const footerLinks: Array<{
 	sectName: string;
-	sectLinks: Array<{ name: string; path: string }>;
+	sectLinks: Array<{ name: string; path: string, extdetails?: string }>;
 }> = [
 	{
 		sectName: 'Our services',
@@ -50,18 +50,22 @@ export const footerLinks: Array<{
 			{
 				name: 'info@macroblocs.com',
 				path: '/',
+        extdetails: 'Email'
 			},
       {
 				name: 'hello@macroblocs.com',
 				path: '/',
+        extdetails: 'Alternative email'
 			},
       {
 				name: '(+234) 810 5631 224',
 				path: '/',
+        extdetails: 'Phone number'
 			},
       {
 				name: '(+234) 810 1436 534',
 				path: '/',
+        extdetails: 'Alternative phone number'
 			},
 		],
 	},

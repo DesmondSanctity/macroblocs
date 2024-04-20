@@ -37,7 +37,7 @@ export default function Product() {
 						Cash-in App
 					</h3>
 				</div>
-				<div className='flex-1 rounded-[12px] px-[2rem] md:px-[2.5rem] py-[2.5rem] md:py-[3.5rem] lg:py-[5rem] flex items-center flex-wrap gap-[2rem] md:gap-[3rem] lg:gap-[5rem] justify-center'>
+				<div className='flex-1 rounded-[12px] md:py-[3.5rem] lg:py-[5rem] flex items-center flex-wrap gap-[2rem] md:gap-[3rem] lg:gap-[5rem] justify-center'>
 					<div className='flex-[4] flex justify-center md:max-w-[450px] basis-[250px]'>
 						<img
 							src={cashInApp.src}
