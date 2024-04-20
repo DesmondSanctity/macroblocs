@@ -16,7 +16,7 @@ export default function Product() {
 	return (
 		<div className='bg-primary'>
 			<Header active={4} />
-			<Stack variant='wrapper' direction='column'>
+			<Stack variant='wrapper' direction='column' className='bg-grid-white/[0.9]'>
 				<div className='flex flex-col items-center pt-[3rem] gap-[0.5rem]'>
 					<div className='flex items-center gap-[1rem]'>
 						<img
