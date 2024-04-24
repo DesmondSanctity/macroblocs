@@ -9,6 +9,7 @@ import Footer from './Footer';
 import Stack from './Stack';
 import Input from './Input';
 import ValueCard from './ValueCard';
+import Newsletter from './Newsletter';
 
 export {
 	Button as AnimatedButton,
@@ -22,4 +23,5 @@ export {
 	Stack,
 	Input,
 	ValueCard,
+	Newsletter,
 };
