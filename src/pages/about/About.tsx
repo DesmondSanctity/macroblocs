@@ -46,9 +46,9 @@ export default function About() {
 							<h5 className='text-sm lg:text-base'>ABOUT US</h5>
 						</div>
 						<h2 className='text-[2.5rem] md:text-[3rem] lg:text-[3.5rem] leading-[120%] font-extrabold text-white max-w-[55rem]'>
-							We empower businesses to thrive in this era
+							We empower people and businesses to thrive in this digital era
 						</h2>
-						<div className='flex gap-[1rem] flex-wrap items-center justify-between'>
+						{/* <div className='flex gap-[1rem] flex-wrap items-center justify-between'>
 							{infoStats.map((e) => (
 								<div
 									key={Math.random()}
@@ -67,7 +67,7 @@ export default function About() {
 									</p>
 								</div>
 							))}
-						</div>
+						</div> */}
 					</div>
 				</div>
 			</section>
