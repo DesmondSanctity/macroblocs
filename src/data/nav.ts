@@ -18,10 +18,10 @@ export const nav: Array<{
 	{
 		path: '/services',
 		title: 'SERVICES',
-		subnav: [
-			{ name: 'Service 1', path: '#services' },
-			{ name: 'Service 1', path: '#services' },
-		],
+		// subnav: [
+		// 	{ name: 'Service 1', path: '#services' },
+		// 	{ name: 'Service 1', path: '#services' },
+		// ],
 	},
 	{
 		path: '/product',

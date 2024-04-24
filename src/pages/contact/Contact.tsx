@@ -14,7 +14,7 @@ export default function Contact() {
 				variant='wrapper'
 				className='justify-center'
 			>
-				<Stack className='max-w-[990px] w-full flex-col mt-[2rem]'>
+				<Stack variant='wrapper-sm' className='flex-col mt-[2rem]'>
 					<div className='flex gap-[1rem] items-center max-[480px]:justify-center'>
 						<img
 							src={LineLong.src}
@@ -71,7 +71,7 @@ export default function Contact() {
 								className={`border-b pt-[0.75rem] border-subtle w-full min-h-[5.5rem] text-base text-subtlest text-sm md:text-base`}
 							></textarea>
 
-							<button className='bg-gradient h-[3rem] px-[1.25rem] right-[0] rounded-[360px] text-xs md:text-sm font-medium mt-[1rem]'>
+							<button className='bg-gradient h-[52px] px-[1.25rem] right-[0] rounded-[360px] text-xs md:text-sm font-medium mt-[1rem]'>
 								SUBMIT
 							</button>
 						</form>
