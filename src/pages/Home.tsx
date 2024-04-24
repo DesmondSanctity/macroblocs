@@ -77,7 +77,7 @@ export default function Home() {
 						<div className='flex-[5] md:max-w-[500px] gap-[1.5rem] md:gap-[2rem] flex flex-col basis-[310px]'>
 							<SectionTitle title='OUR FLAGSHIP PRODUCT' />
 							<h3 className='text-[1.5rem] md:text-[2rem] lg:text-[2.81rem] font-extrabold leading-[120%] mt-[-0.75rem]'>
-								9ja's first automated crypto-to-naira app
+								Nigeria's first automated crypto-to-naira app
 							</h3>
 							<p className='text-base leading-[156%] text-subtle'>
 								Our flagship product, Cash-in App, stands as
@@ -128,7 +128,7 @@ export default function Home() {
 							/>
 						</div>
 						<div className='flex-1 basis-[385px]'>
-							<p className='text-subtle text-base leading-[156%]'>
+							<p className='text-subtle text-base leading-[250%]'>
 								Since our establishment in September 2022,
 								Macroblocs has been committed to crafting and
 								managing integrated technology products for
@@ -136,19 +136,12 @@ export default function Home() {
 								is to empower users through accessible and
 								inclusive technology solutions, unlocking
 								digital resource potential and driving growth
-								for individuals and businesses. <br /> <br /> As
-								we expand our presence across Africa and beyond,
-								our performance-driven culture and
-								customer-centric approach remain central to our
-								operations. We strive to deliver innovative
-								solutions that cater to the evolving needs of
-								our diverse clientele, ensuring our continued
-								commitment to excellence and user empowerment.
+								for individuals and businesses.
 							</p>
 						</div>
 					</div>
 
-					<div className='flex gap-[1rem] flex-wrap items-center justify-between'>
+					{/* <div className='flex gap-[1rem] flex-wrap items-center justify-between'>
 						{infoStats.map((e) => (
 							<div
 								key={Math.random()}
@@ -162,7 +155,7 @@ export default function Home() {
 								</p>
 							</div>
 						))}
-					</div>
+					</div> */}
 				</Stack>
 
 				{/* info scroll */}
@@ -175,7 +168,7 @@ export default function Home() {
 				>
 					<div className='flex items-center'>
 						<div className='flex-1 flex flex-col'>
-							<SectionTitle title='OUR SERVICES' />
+							<SectionTitle title='OUR WORKS' />
 							<h3 className='max-w-[575px] text-[2rem] md:text-[2.75rem] lg:text-[3.5rem] leading-[100%] font-extrabold'>
 								What we do
 							</h3>
@@ -190,12 +183,12 @@ export default function Home() {
 						<Accordion
 							details='Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid quae repellendus nostrum minus numquam, quos animi. Dolores error doloribus provident.'
 							onMoreClick={() => console.log('more')}
-							title='Transaction Tracking'
+							title='Our Products'
 						/>
 						<Accordion
 							details='Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid quae repellendus nostrum minus numquam, quos animi. Dolores error doloribus provident.'
 							onMoreClick={() => console.log('more')}
-							title='Blockchain consulting services'
+							title='Our Services'
 						/>
 					</div>
 				</Stack>
@@ -250,7 +243,7 @@ export default function Home() {
 							/>
 						</div>
 						<h3 className='max-w-[575px] text-[2rem] md:text-[2.75rem] lg:text-[3.5rem] leading-[100%] font-extrabold'>
-							What our clients say
+							What our users say
 						</h3>
 					</div>
 
