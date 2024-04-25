@@ -85,7 +85,7 @@ export default function About() {
 						/>
 					</div>
 					<div className='flex-1 basis-[385px] gap-[3rem] flex flex-col'>
-						<p className='text-subtle text-base leading-[156%]'>
+						<p className='text-subtle text-base leading-[156%]' style={{fontSize: '1.2rem'}}>
 							Since our establishment in September 2022,
 							Macroblocs has been committed to crafting and
 							managing integrated technology products for Africa’s
@@ -107,7 +107,7 @@ export default function About() {
 					</div>
 				</div>
 			</Stack>
-			<InfoScroll />
+			{/* <InfoScroll /> */}
 			<Stack
 				variant='wrapper'
 				className='flex flex-col gap-[2rem] md:gap-[3.125rem]'
@@ -136,7 +136,7 @@ export default function About() {
 						/>
 					</div>
 					<div className='flex-1 basis-[385px] flex flex-col gap-[1.5rem]'>
-						<p className='text-subtle text-base leading-[156%]'>
+						<p className='text-subtle text-base leading-[156%]' style={{fontSize: '1.3rem'}}>
 							With our vision to be the global partner of choice
 							for empowering emerging markets, one digital
 							innovation at a time, our mission are as follows:

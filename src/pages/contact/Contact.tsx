@@ -31,7 +31,7 @@ export default function Contact() {
 					<div className='mt-[3.5rem] flex flex-wrap gap-[3.5rem] items-center'>
 						<form className='p-[1.5rem] md:p-[2.25rem] flex flex-col bg-grey flex-1 basis-[467px] rounded-[12px] gap-[1rem] md:gap-[2rem]'>
 							<h3 className='text-[1.25rem] md:text-[1.5rem] lg:text-[2rem] font-semibold max-[480px]:text-center'>
-								Drop us a message
+								Send us a message
 							</h3>
 
 							<Input
@@ -42,18 +42,18 @@ export default function Contact() {
 								<Input
 									flexBasis='177px'
 									flexGrow='1'
-									placeholder='Full name'
+									placeholder='Email'
 									className='text-sm md:text-base'
 								/>
 								<Input
 									flexBasis='177px'
 									flexGrow='1'
-									placeholder='Full name'
+									placeholder='Phone Number'
 									className='text-sm md:text-base'
 								/>
 							</div>
 							<Input
-								placeholder='Website (Optional)'
+								placeholder='Company Name (Optional)'
 								className='text-sm md:text-base'
 							/>
 							<Input
