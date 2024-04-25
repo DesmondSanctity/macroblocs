@@ -50,6 +50,7 @@ export default function Product() {
       <AnimatedButton
        className='text-base font-medium px-[1.5rem] w-[fit-content]'
        style={{ fontSize: '1.3rem' }}
+       onClick={() => window.open('https://cash-in.app', '_blank')}
       >
        CASH-IN WEBSITE
       </AnimatedButton>
