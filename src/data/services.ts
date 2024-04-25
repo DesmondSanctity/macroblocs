@@ -1,7 +1,7 @@
 export const services: Array<{ title: string; details: string }> = [
 	{
 		details:
-			'At Macrobloc, we craft and operate technology products to fuel the emerging digital economy, meeting diverse needs and empowering users. Our focus on innovation and user-centric design drives growth and shapes the future of technology.',
+			'At Macroblocs, we craft and operate technology products to fuel the emerging digital economy, meeting diverse needs and empowering users. Our focus on innovation and user-centric design drives growth and shapes the future of technology.',
 		title: 'Build and operate',
 	},
 	{
@@ -10,7 +10,7 @@ export const services: Array<{ title: string; details: string }> = [
 		title: 'Transaction tracking',
 	},
 	{
-		details: `With Macrobloc's address clustering solutions, clients can identify and group related blockchain addresses, enhancing transparency and security in their transactions. By clustering addresses based on commonalities, such as ownership or transaction history, businesses gain a deeper understanding of their blockchain activities and streamline their operations more efficiently`,
+		details: `With Macroblocs's address clustering solutions, clients can identify and group related blockchain addresses, enhancing transparency and security in their transactions. By clustering addresses based on commonalities, such as ownership or transaction history, businesses gain a deeper understanding of their blockchain activities and streamline their operations more efficiently`,
 		title: 'Address clustering',
 	},
 	{

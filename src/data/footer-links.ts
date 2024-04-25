@@ -52,21 +52,21 @@ export const footerLinks: Array<{
 				path: '/',
         extdetails: 'Email'
 			},
+   //    {
+			// 	name: 'hello@macroblocs.com',
+			// 	path: '/',
+   //      extdetails: 'Alternative email'
+			// },
       {
-				name: 'hello@macroblocs.com',
-				path: '/',
-        extdetails: 'Alternative email'
-			},
-      {
-				name: '(+234) 810 5631 224',
+				name: '(+234) 802 8888 064',
 				path: '/',
         extdetails: 'Phone number'
 			},
-      {
-				name: '(+234) 810 1436 534',
-				path: '/',
-        extdetails: 'Alternative phone number'
-			},
+   //    {
+			// 	name: '(+234) 810 1436 534',
+			// 	path: '/',
+   //      extdetails: 'Alternative phone number'
+			// },
 		],
 	},
 ];
