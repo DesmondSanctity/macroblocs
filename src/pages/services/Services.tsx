@@ -17,7 +17,7 @@ export default function Services() {
      <AnimatedButton
       className='text-base font-medium mt-[5rem] px-[2.5rem] w-[fit-content]'
       style={{ fontSize: '1.3rem' }}
-      onClick={() => router.push('/product')}
+      onClick={() => router.push('/contact')}
      >
       TALK TO US
      </AnimatedButton>
@@ -49,6 +49,13 @@ export default function Services() {
        </div>
       </div>
      ))}
+   <AnimatedButton
+      className='text-base font-medium mt-[5rem] px-[2.5rem] w-[fit-content]'
+      style={{ fontSize: '1.3rem' }}
+      onClick={() => router.push('/contact')}
+     >
+      TALK TO US
+     </AnimatedButton>
     </Stack>
    </Stack>
    <Footer />
