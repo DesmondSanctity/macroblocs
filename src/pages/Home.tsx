@@ -6,6 +6,7 @@ import {
 	Accordion,
 	AnimatedButton,
 	BlogCard,
+  Mention,
 	Footer,
 	Header,
 	InfoScroll,
@@ -50,7 +51,10 @@ export default function Home() {
       <h2 className='text-[2.5rem] md:text-[3rem] lg:text-[3.5rem] leading-[100%] font-extrabold text-white'>
        Our technology meets your needs
       </h2>
-      <p className='text-lg font-medium text-white leading-[160%]' style={{ fontSize: '1.4rem' }}>
+      <p
+       className='text-lg font-medium text-white leading-[160%]'
+       style={{ fontSize: '1.4rem' }}
+      >
        Empower your business with data-driven solutions. From transaction
        tracking to digital transformation consulting, we've got you covered
       </p>
@@ -60,6 +64,21 @@ export default function Home() {
       </AnimatedButton>
      </div>
     </div>
+   </section>
+
+   {/* mention section */}
+   <section className='bg-primary py-[2rem] md:py-[3.5rem] lg:py-[5rem]'>
+    <div className='flex flex-col items-center'>
+     <div className='flex items-center gap-[1rem]'>
+      <img src={indicatorLeft.src} className='max-[410px]:hidden' alt='' />
+      <p className='text-sm lg:text-base gradient-text'>MENTIONS</p>
+      <img src={indicatorRight.src} className='max-[410px]:hidden' alt='' />
+     </div>
+     <h3 className=' max-w-[575px] text-[2rem] md:text-[2.75rem] lg:text-[3.5rem] leading-[100%] font-extrabold'>
+      As seen in the media
+     </h3>
+    </div>
+    <Mention />
    </section>
 
    {/* main section */}
@@ -75,7 +94,10 @@ export default function Home() {
        <h3 className='text-[1.5rem] md:text-[2rem] lg:text-[2.81rem] font-extrabold leading-[120%] mt-[-0.75rem]'>
         Nigeria's first automated crypto-to-naira app
        </h3>
-       <p className='text-base leading-[156%] text-subtle' style={{ fontSize: '1.4rem' }}>
+       <p
+        className='text-base leading-[156%] text-subtle'
+        style={{ fontSize: '1.4rem' }}
+       >
         Our flagship product, Cash-in App, stands as Nigeria’s first automated
         Crypto-to-Naira App. This innovative solution automatically converts
         users' cryptocurrency assets into Naira and instantly transfers the
@@ -114,14 +136,17 @@ export default function Home() {
         className='lg:w-full object-cover'
         style={{
          aspectRatio: '1/0.90',
-									height: '300px',
-									width: '600px',
+         height: '300px',
+         width: '600px',
         }}
         alt=''
        />
       </div>
       <div className='flex-1 basis-[385px]'>
-       <p className='text-subtle text-base leading-[200%]' style={{fontSize: '1.4rem'}}>
+       <p
+        className='text-subtle text-base leading-[200%]'
+        style={{ fontSize: '1.4rem' }}
+       >
         Since our establishment in September 2022, Macroblocs has been committed
         to crafting and managing integrated technology products for Africa’s
         diverse business landscape. Our mission is to empower users through
