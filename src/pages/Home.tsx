@@ -3,16 +3,16 @@
 import { useEffect, useState } from 'react';
 import { useRouter } from 'next/router';
 import {
-	Accordion,
-	AnimatedButton,
-	BlogCard,
-  Mention,
-	Footer,
-	Header,
-	InfoScroll,
-	ProcessCard,
-	SectionTitle,
-	Stack,
+ Accordion,
+ AnimatedButton,
+ BlogCard,
+ Mention,
+ Footer,
+ Header,
+ InfoScroll,
+ ProcessCard,
+ SectionTitle,
+ Stack,
 } from '@/components';
 import bg from '../../public/macrobloc-video.gif';
 import cashInApp from '@/assets/cash-in-app.png';
@@ -25,10 +25,15 @@ import avatar from '@/assets/avatar.jpg';
 import arrowRight from '@/assets/arrow-right-button.svg';
 import arrowLeft from '@/assets/arrow-left-button.svg';
 import { infoStats } from '@/data/info-stats';
+import { post1 } from '@/data/blog/home/blog-0001';
+import { post2 } from '@/data/blog/home/blog-0002';
+import { post3 } from '@/data/blog/home/blog-0003';
+
+const blogPosts = post1.concat(post2, post3);
 
 export default function Home() {
-	const router = useRouter();
-	return (
+ const router = useRouter();
+ return (
   <div className='flex flex-col relative'>
    <Header active={0} />
 
@@ -294,15 +299,18 @@ export default function Home() {
        </h3>
       </div>
       <div className='flex-1 hidden md:flex justify-end'>
-       <AnimatedButton className='px-[1.5rem]'>
+       <AnimatedButton
+        className='px-[1.5rem]'
+        onClick={() => router.push('/blog')}
+       >
         BROWSE ALL ARTICLES
        </AnimatedButton>
       </div>
      </div>
 
      <div className='flex flex-wrap justify-center gap-[3.5rem]'>
-      {[{}, {}, {}].map((e) => (
-       <BlogCard key={Math.random()} />
+      {blogPosts.map((post) => (
+       <BlogCard key={post?.id} post={post} />
       ))}
      </div>
     </Stack>
