@@ -1,7 +1,9 @@
 import React from 'react';
-import { Header, Footer, Stack, SectionTitle } from '@/components';
+import { useRouter } from 'next/router';
+import { Header, Footer, Stack, SectionTitle, AnimatedButton } from '@/components';
 import { services } from '@/data/services';
 export default function Services() {
+  const router = useRouter();
 	return (
   <main>
    <Header active={3} />
@@ -11,6 +13,14 @@ export default function Services() {
      <h3 className='text-[2rem] md:text-[2.75rem] lg:text-[3.5rem] leading-[120%] font-extrabold'>
       Technology that meets your needs
      </h3>
+
+     <AnimatedButton
+      className='text-base font-medium mt-[5rem] px-[2.5rem] w-[fit-content]'
+      style={{ fontSize: '1.3rem' }}
+      onClick={() => router.push('/product')}
+     >
+      TALK TO US
+     </AnimatedButton>
     </Stack>
     <Stack className='flex-1 basis-[782px] gap-[4.5rem]' direction='column'>
      {services.map((e, index) => (
