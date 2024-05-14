@@ -28,11 +28,23 @@ import { infoStats } from '@/data/info-stats';
 import { post1 } from '@/data/blog/home/blog-0001';
 import { post2 } from '@/data/blog/home/blog-0002';
 import { post3 } from '@/data/blog/home/blog-0003';
+import { testimonies } from '@/data/testimonials';
 
 const blogPosts = post1.concat(post2, post3);
 
 export default function Home() {
  const router = useRouter();
+ const [activeTestimony, setActiveTestimony] = useState(0);
+
+ const prevTestimony = () => {
+  if (activeTestimony === 0) setActiveTestimony(testimonies.length - 1);
+  else setActiveTestimony(activeTestimony - 1);
+ };
+ const nextTestimony = () => {
+  if (activeTestimony === testimonies.length - 1) setActiveTestimony(0);
+  else setActiveTestimony(activeTestimony + 1);
+ };
+
  return (
   <div className='flex flex-col relative'>
    <Header active={0} />
@@ -256,36 +268,51 @@ export default function Home() {
        alt=''
       />
 
-      <p className='text-base md:text-lg lg:text-[1.25rem] leading-[160%]'>
-       Working with Macrobloc has been an amazing experience for our team at
-       DevMade. They’ve made transaction tracking very effective and productive.
-      </p>
+      {testimonies && testimonies.length > 0 && (
+       <div>
+        <p className='text-base md:text-lg lg:text-[1.25rem] leading-[160%]'>
+         {testimonies[activeTestimony].testimony}
+        </p>
 
-      <div className='flex items-center justify-between'>
-       <div className='flex gap-[0.75rem] items-center'>
-        <img
-         src={avatar.src}
-         className='border-primary border rounded-full md:w-[4.5rem] object-cover w-[3.75rem] h-[3.75rem] md:h-[4.5rem]'
-         alt=''
-        />
-        <div className='flex flex-col'>
-         <h5 className='text-sm md:text-base lg:text-lg font-semibold'>
-          Gideon Ogunkola
-         </h5>
-         <p className='text-xs md:text-sm'>VP of Design at Agency</p>
+        <div className='flex items-center justify-between'>
+         <div className='flex gap-[0.75rem] items-center mt-[1.5rem]'>
+          <img
+           src={testimonies[activeTestimony].avatar}
+           className='border-primary border rounded-full md:w-[4.5rem] object-cover w-[3.75rem] h-[3.75rem] md:h-[4.5rem]'
+           alt=''
+          />
+          <div className='flex flex-col'>
+           <h5 className='text-sm md:text-base lg:text-lg font-semibold'>
+            {testimonies[activeTestimony].author}
+           </h5>
+           <p className='text-xs md:text-sm'>
+            {testimonies[activeTestimony].title}
+           </p>
+          </div>
+         </div>
+
+         <div className='flex gap-[1.5rem] items-center mt-[1.5rem]'>
+          <button
+           className='w-[2.5rem] h-[2.5rem] md:w-[3rem] md:h-[3rem] rounded-full border flex items-center justify-center'
+           onClick={() => prevTestimony()}
+          >
+           <img src={arrowLeft.src} className='w-[1.5rem] md:w-[2rem]' alt='' />
+          </button>
+
+          <button
+           className='w-[2.5rem] h-[2.5rem] md:w-[3rem] md:h-[3rem] rounded-full border flex items-center justify-center'
+           onClick={() => nextTestimony()}
+          >
+           <img
+            src={arrowRight.src}
+            className='w-[1.5rem] md:w-[2rem]'
+            alt=''
+           />
+          </button>
+         </div>
         </div>
        </div>
-
-       <div className='flex gap-[1.5rem] items-center'>
-        <button className='w-[2.5rem] h-[2.5rem] md:w-[3rem] md:h-[3rem] rounded-full border flex items-center justify-center'>
-         <img src={arrowLeft.src} className='w-[1.5rem] md:w-[2rem]' alt='' />
-        </button>
-
-        <button className='w-[2.5rem] h-[2.5rem] md:w-[3rem] md:h-[3rem] rounded-full border flex items-center justify-center'>
-         <img src={arrowRight.src} className='w-[1.5rem] md:w-[2rem]' alt='' />
-        </button>
-       </div>
-      </div>
+      )}
      </div>
     </Stack>
 
