@@ -24,7 +24,11 @@ export default function Services() {
     </Stack>
     <Stack className='flex-1 basis-[782px] gap-[4.5rem]' direction='column'>
      {services.map((e, index) => (
-      <div key={Math.random()} className='flex flex-col gap-[1.25rem]'>
+      <div
+       key={Math.random()}
+       className='flex flex-col gap-[1.25rem]'
+       id={e.id}
+      >
        <div className='flex flex-col gap-[1rem]'>
         <h3 className='text-[3rem] lg:text-[3.5rem] font-extrabold stroke-text leading-[normal]'>
          0{index + 1}
@@ -49,7 +53,7 @@ export default function Services() {
        </div>
       </div>
      ))}
-   <AnimatedButton
+     <AnimatedButton
       className='text-base font-medium mt-[5rem] px-[2.5rem] w-[fit-content]'
       style={{ fontSize: '1.3rem' }}
       onClick={() => router.push('/contact')}

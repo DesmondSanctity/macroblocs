@@ -1,13 +1,3 @@
-import React from 'react';
-import ReactDOMServer from 'react-dom/server';
-
-const linkElement = React.createElement(
- 'a',
- { href: 'https://example.com', target: '_blank', rel: 'noopener noreferrer' },
- 'mobile app'
-);
-const linkMarkup = ReactDOMServer.renderToStaticMarkup(linkElement);
-
 export const post1 = [
  {
   id: 'blog-0001',

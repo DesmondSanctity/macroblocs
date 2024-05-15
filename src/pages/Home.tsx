@@ -72,8 +72,8 @@ export default function Home() {
        className='text-lg font-medium text-white leading-[160%]'
        style={{ fontSize: '1.4rem' }}
       >
-       Empower your business with data-driven solutions. From transaction
-       tracking to digital transformation consulting, we've got you covered
+       Our tech solutions empower individuals and businesses to succeed in the
+       new age of digital technology.
       </p>
 
       <AnimatedButton className='px-[1.5rem] w-[fit-content]'>
@@ -115,14 +115,17 @@ export default function Home() {
         className='text-base leading-[156%] text-subtle'
         style={{ fontSize: '1.4rem' }}
        >
-        Our flagship product, Cash-in App, stands as Nigeria’s first automated
+        Our flagship product, Cash-in App, is Nigeria’s first automated
         Crypto-to-Naira App. This innovative solution automatically converts
-        users' cryptocurrency assets into Naira and instantly transfers the
-        latter to the users’ nominated local bank accounts, offering
-        unparalleled simplicity, efficiency and security in crypto liquidations.
+        user's cryptocurrency assets into Naira and instantly transfers it to
+        their bank account, offering unparalleled simplicity, efficiency and
+        security in crypto liquidations
        </p>
 
-       <AnimatedButton className='text-base font-medium px-[1.5rem] w-[fit-content]'>
+       <AnimatedButton
+        className='text-base font-medium px-[1.5rem] w-[fit-content]'
+        onClick={() => window.open('https://cash-in.app', '_blank')}
+       >
         LEARN MORE
        </AnimatedButton>
       </div>
@@ -142,7 +145,7 @@ export default function Home() {
        </h3>
       </div>
       <div className='flex-1 flex justify-end max-[600px]:hidden'>
-       <AnimatedButton className='px-[1.5rem]'>READ MORE</AnimatedButton>
+       <AnimatedButton className='px-[1.5rem]'onClick={() => router.push('/about')}>READ MORE</AnimatedButton>
       </div>
      </div>
 
@@ -203,7 +206,7 @@ export default function Home() {
        </h3>
       </div>
       <div className='flex-1 hidden md:flex justify-end'>
-       <AnimatedButton className='px-[1.5rem]'>READ MORE</AnimatedButton>
+       <AnimatedButton className='px-[1.5rem]' onClick={() => router.push('/services')}>READ MORE</AnimatedButton>
       </div>
      </div>
      <div>
