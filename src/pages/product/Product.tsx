@@ -36,11 +36,11 @@ export default function Product() {
        className='text-base leading-[156%] text-subtle'
        style={{ fontSize: '1.4rem' }}
       >
-       Our flagship product, Cash-in App, stands as Nigeria’s first automated
+       Our flagship product, Cash-in App, is Nigeria’s first automated
        Crypto-to-Naira App. This innovative solution automatically converts
-       users' cryptocurrency assets into Naira and instantly transfers the
-       latter to the users’ nominated local bank accounts, offering unparalleled
-       simplicity, efficiency and security in crypto liquidations.
+       user's cryptocurrency assets into Naira and instantly transfers it to
+       their bank account, offering unparalleled simplicity, efficiency and
+       security in crypto liquidations
        <br /> <br />
        With Cash-in App, users can navigate the complexities of cryptocurrency
        transactions with confidence, making it easier than ever to participate

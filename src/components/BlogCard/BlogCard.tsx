@@ -10,7 +10,7 @@ export default function BlogCard({
  post: {
   id: string;
   imageLink: string;
-  tag: string;
+  title: string;
   author: string;
   datePublished: string;
  };
@@ -34,7 +34,7 @@ export default function BlogCard({
     </div>
     <div className='flex flex-col gap-[0.75rem] lg:gap-[0.875rem]'>
      <h5 className='md:text-lg lg:text-[1.25rem] font-medium leading-[150%] text-grey'>
-      {post?.tag}
+      {post?.title}
      </h5>
      <div className='flex items-center gap-[0.75rem]'>
       <p className='text-sm text-gray'>{post?.author}</p>
