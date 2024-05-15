@@ -16,14 +16,14 @@ import { post1 } from '@/data/blog/home/blog-0001';
 import { post2 } from '@/data/blog/home/blog-0002';
 import { post3 } from '@/data/blog/home/blog-0003';
 
-
 const blogPosts = post1.concat(post2, post3);
 
-
 export default function BlogPost() {
-	const router = useRouter();
-	const { id } = router.query;
-	const blogContent = blogPosts.find(post => post.id === id);
+ const router = useRouter();
+ const { id } = router.query;
+ const blogContent = blogPosts.find((post) => post.id === id);
+ const title =
+  'IN WEB3.0  |  8 MINS READ  |' + ' ' + blogContent?.datePublished;
  return (
   <main>
    <Header active={2} />
@@ -33,7 +33,7 @@ export default function BlogPost() {
     className='justify-center mt-[3.5rem]'
    >
     <Stack variant='wrapper-sm' direction='column' className='gap-[0.5rem]'>
-     <SectionTitle title='IN WEB3.0  |  8 MINS READ  |  `${blogContent?.datePublished}`' />
+     <SectionTitle title={title} />
      <h3 className='text-[2rem] md:text-[2.75rem] lg:text-[3.5rem] leading-[120%] font-extrabold'>
       {blogContent?.title}
      </h3>
