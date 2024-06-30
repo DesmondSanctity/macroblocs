@@ -5,19 +5,11 @@ import x from '@/assets/new-twitter.svg';
 
 export const socials: Array<{ logo: any; link: string }> = [
 	{
-		link: '#',
-		logo: fb,
-	},
-	{
-		link: '#',
-		logo: ig,
-	},
-	{
-		link: '#',
+		link: 'https://www.linkedin.com/company/macroblocs',
 		logo: linkedin,
 	},
 	{
-		link: '#',
+		link: 'https://x.com/macroblocs',
 		logo: x,
 	},
 ];

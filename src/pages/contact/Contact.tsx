@@ -83,7 +83,7 @@ export default function Contact() {
        </div>
        <Stack className='items-center gap-[1.25rem]'>
         {socials.map((e) => (
-         <Link href={e.link} key={Math.random()}>
+         <Link href={e.link} target="blank" key={Math.random()}>
           <img src={e.logo.src} alt='' />
          </Link>
         ))}
