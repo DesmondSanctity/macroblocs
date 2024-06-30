@@ -25,12 +25,9 @@ import avatar from '@/assets/avatar.jpg';
 import arrowRight from '@/assets/arrow-right-button.svg';
 import arrowLeft from '@/assets/arrow-left-button.svg';
 import { infoStats } from '@/data/info-stats';
-import { post1 } from '@/data/blog/home/blog-0001';
-import { post2 } from '@/data/blog/home/blog-0002';
-import { post3 } from '@/data/blog/home/blog-0003';
 import { testimonies } from '@/data/testimonials';
-
-const blogPosts = post1.concat(post2, post3);
+import { useBlog } from '@/context/BlogContext';
+import { extractImageAndExcerpt } from '@/utils/extract';
 
 export default function Home() {
  const router = useRouter();
@@ -44,6 +41,16 @@ export default function Home() {
   if (activeTestimony === testimonies.length - 1) setActiveTestimony(0);
   else setActiveTestimony(activeTestimony + 1);
  };
+
+ const { posts, loading, error } = useBlog();
+
+ if (loading) {
+  return <div>Loading...</div>;
+ }
+
+ if (error) {
+  return <div>{error}</div>;
+ }
 
  return (
   <div className='flex flex-col relative'>
@@ -145,7 +152,12 @@ export default function Home() {
        </h3>
       </div>
       <div className='flex-1 flex justify-end max-[600px]:hidden'>
-       <AnimatedButton className='px-[1.5rem]'onClick={() => router.push('/about')}>READ MORE</AnimatedButton>
+       <AnimatedButton
+        className='px-[1.5rem]'
+        onClick={() => router.push('/about')}
+       >
+        READ MORE
+       </AnimatedButton>
       </div>
      </div>
 
@@ -206,7 +218,12 @@ export default function Home() {
        </h3>
       </div>
       <div className='flex-1 hidden md:flex justify-end'>
-       <AnimatedButton className='px-[1.5rem]' onClick={() => router.push('/services')}>READ MORE</AnimatedButton>
+       <AnimatedButton
+        className='px-[1.5rem]'
+        onClick={() => router.push('/services')}
+       >
+        READ MORE
+       </AnimatedButton>
       </div>
      </div>
      <div>
@@ -339,9 +356,18 @@ export default function Home() {
      </div>
 
      <div className='flex flex-wrap justify-center gap-[3.5rem]'>
-      {blogPosts.map((post) => (
-       <BlogCard key={post?.id} post={post} />
-      ))}
+      {posts.slice(0, 3).map((post) => {
+       const { imgSrc } = extractImageAndExcerpt(
+        post['content:encoded']
+       );
+       return (
+        <BlogCard
+         key={post?.guid}
+         post={post}
+         imgSrc={imgSrc || ''}
+        />
+       );
+      })}
      </div>
     </Stack>
    </main>

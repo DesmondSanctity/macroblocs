@@ -1,6 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { useRouter } from 'next/router';
+import ReactHtmlParser from 'react-html-parser';
 import {
  Header,
  Footer,
@@ -10,20 +11,25 @@ import {
  BlogCard,
  AnimatedButton,
 } from '@/components';
-import Blog3 from '@/assets/blog-3.jpg';
 import user from '@/assets/user.jpg';
-import { post1 } from '@/data/blog/home/blog-0001';
-import { post2 } from '@/data/blog/home/blog-0002';
-import { post3 } from '@/data/blog/home/blog-0003';
+import { useBlog } from '@/context/BlogContext';
+import { extractHeadings, extractImageAndExcerpt } from '@/utils/extract';
 
-const blogPosts = post1.concat(post2, post3);
 
-export default function BlogPost() {
+const BlogPost: React.FC = () => {
+ const { posts } = useBlog();
  const router = useRouter();
+ const [headings, setHeadings] = useState<
+  { id: string; text: string; level: number }[]
+ >([]);
  const { id } = router.query;
- const blogContent = blogPosts.find((post) => post.id === id);
- const title =
-  'IN WEB3.0  |  8 MINS READ  |' + ' ' + blogContent?.datePublished;
+ const post = posts.find((p) => p.guid === id);
+
+ if (!post) {
+  return <div>Post not found</div>;
+ }
+
+ const title = 'IN WEB3.0  |  8 MINS READ  |' + ' ' + post?.pubDate;
  return (
   <main>
    <Header active={2} />
@@ -35,10 +41,10 @@ export default function BlogPost() {
     <Stack variant='wrapper-sm' direction='column' className='gap-[0.5rem]'>
      <SectionTitle title={title} />
      <h3 className='text-[2rem] md:text-[2.75rem] lg:text-[3.5rem] leading-[120%] font-extrabold'>
-      {blogContent?.title}
+      {post?.title}
      </h3>
      <img
-      src={blogContent?.imageLink}
+      src={'#'}
       alt=''
       className='mt-[2rem] md:mt-[2.75rem] lg:mt-[3.5rem]'
       style={{
@@ -61,42 +67,23 @@ export default function BlogPost() {
       />
       <div>
        <h4 className='text-[1.25rem] md:text-[1.5rem] font-bold text-grey'>
-        {blogContent?.author}
+        {post?.creator}
        </h4>
        <p className='text-sm md:text-base text-subtlest'>Author</p>
       </div>
      </div>
      <div className='py-[3rem] md:py-[5rem] lg:py-[7.5rem] flex flex-wrap gap-[3.5rem]'>
-      <div className='grow basis-[272px]'>
+      {/* <div className='grow basis-[272px]'>
        <h5 className='text-[1rem] md:text-[1.25rem] font-semibold'>
         In this article
        </h5>
        <div className='flex flex-col gap-[0.5rem] mt-[0.75rem] md:mt-[1.5rem]'>
-        {blogContent?.contents.map((e) => (
-         <p key={Math.random()} className='text-sm md:text-base text-subtle'>
-          {e.subtitle}
-         </p>
-        ))}
+        <TableOfContents headings={headings} />
        </div>
-      </div>
-      <div className='grow basis-[662px] flex flex-col gap-[2rem] md:gap-[2.75rem] lg:gap-[4rem]'>
-       {blogContent?.contents.map((e) => (
-        <div
-         key={Math.random()}
-         className='flex flex-col gap-[0.75rem] md:gap-[1rem]'
-        >
-         <h5 className='text-[1.25rem] md:text-[1.5rem] font-bold'>
-          {e.subtitle}
-         </h5>
-         {/* <p>{e.content}</p> */}
-         <pre
-          className='text-sm md:text-base leading-[160%] text-grey'
-          style={{ whiteSpace: 'pre-wrap' }}
-         >
-          {e.content}
-         </pre>
-        </div>
-       ))}
+      </div> */}
+      <div className='medium-content'>
+       <h1>{post.title}</h1>
+       {ReactHtmlParser(post['content:encoded'])}
       </div>
      </div>
     </Stack>
@@ -118,12 +105,23 @@ export default function BlogPost() {
     </div>
 
     <div className='flex flex-wrap justify-center gap-[3.5rem]'>
-     {blogPosts.map((post) => (
-      <BlogCard key={post.id} post={post} />
-     ))}
+     {posts.map((post) => {
+      const { imgSrc } = extractImageAndExcerpt(
+       post['content:encoded']
+      );
+      return (
+       <BlogCard
+        key={post?.guid}
+        post={post}
+        imgSrc={imgSrc || ''}
+       />
+      );
+     })}
     </div>
    </Stack>
    <Footer />
   </main>
  );
-}
+};
+
+export default BlogPost;

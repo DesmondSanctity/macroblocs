@@ -1,11 +1,11 @@
-import '@/styles/globals.css'
-import type { AppProps } from 'next/app'
-import { Provider } from 'react-redux'
-import store from '@/store/store'
+import '@/styles/globals.css';
+import type { AppProps } from 'next/app';
+import { BlogProvider } from '@/context/BlogContext';
 
 export default function App({ Component, pageProps }: AppProps) {
-  return (
-    <Provider store={store}>
-      <Component {...pageProps} />
-    </Provider> 
-  )}
+ return (
+  <BlogProvider>
+   <Component {...pageProps} />
+  </BlogProvider>
+ );
+}

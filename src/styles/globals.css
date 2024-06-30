@@ -99,3 +99,55 @@ body {
 		transform: translateX(0);
 	}
 }
+
+/* styles/medium.css */
+.medium-content {
+  font-family: Arial, sans-serif;
+		font-size: medium;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+
+.medium-content {
+  margin-bottom: 2em;
+}
+
+.medium-content h1 {
+  margin: 0.5em 0;
+		font-size: large;
+		text-align: center;
+}
+
+.medium-content h2 {
+  margin: 0.5em 0;
+}
+
+.medium-content h4 {
+  margin: 0.5em 0;
+		font-size: smaller;
+		font-style: italic;
+		text-align: center;
+}
+
+.medium-content img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 1em 0;
+}
+
+.medium-content p {
+  margin: 1em 0;
+		line-height: 1.6;
+}
+
+.medium-content a {
+  color: #1a0dab;
+  text-decoration: none;
+}
+
+.medium-content a:hover {
+  text-decoration: underline;
+}

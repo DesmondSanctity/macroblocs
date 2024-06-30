@@ -11,20 +11,25 @@ import {
 } from '@/components';
 import LineLong from '@/assets/lineLong2.svg';
 import lineShort from '@/assets/section-title-indicator.svg';
-import { featured } from '@/data/blog/featured';
 import divider from '@/assets/divider.svg';
 import Link from 'next/link';
-import { post1 } from '@/data/blog/home/blog-0001';
-import { post2 } from '@/data/blog/home/blog-0002';
-import { post3 } from '@/data/blog/home/blog-0003';
-import { post4 } from '@/data/blog/home/blog-0004';
-import { post5 } from '@/data/blog/home/blog-0005';
-import { post6 } from '@/data/blog/home/blog-0006';
+import { extractImageAndExcerpt } from '@/utils/extract';
+import { useBlog } from '@/context/BlogContext';
 
-const blogPosts = post1.concat(post2, post3, post4, post5, post6);
+
 
 export default function Blog() {
  const [active, setActive] = useState(0);
+ const { posts, loading, error } = useBlog();
+
+ if (loading) {
+  return <div>Loading...</div>;
+ }
+
+ if (error) {
+  return <div>{error}</div>;
+ }
+
  return (
   <main>
    <Header active={2} />
@@ -59,9 +64,9 @@ export default function Blog() {
      </div>
      <div className='flex flex-wrap items-center gap-[2rem] md:gap-[3rem] lg:gap-[3.5rem]'>
       <div className='flex-1 basis-[385px]'>
-       <Link href={`${featured[0].link}`} target='blank'>
+       <Link href={`/blog/${encodeURIComponent(posts[0].guid)}`}>
         <img
-         src={featured[0].imageLink}
+         src='https://cdn-images-1.medium.com/max/940/1*QFJ4fh-OqAoOAjswwGckIw.jpeg'
          className='lg:w-full object-cover'
          style={{
           aspectRatio: '1/0.90',
@@ -74,17 +79,17 @@ export default function Blog() {
        <p className='text-sm md:text-base text-subtlest'>EDITORS CHOICE</p>
 
        <h5 className='text-[1.5rem] md:text-[2rem] leading-[150%]'>
-        {featured[0].title}
+        {posts[0].title}
        </h5>
 
        <p className='text-grey text-sm md:text-base leading-[156%]'>
-        {featured[0].excerpt}
+        {extractImageAndExcerpt(posts[0]['content:encodedSnippet']).excerpt}
        </p>
 
        <div className='flex items-center gap-[0.75rem]'>
-        <p className='text-sm text-gray'>{featured[0].author}</p>
+        <p className='text-sm text-gray'>{posts[0].creator}</p>
         <img src={divider.src} alt='' />
-        <p className='text-sm text-gray'>{featured[0].datePublished}</p>
+        <p className='text-sm text-gray'>{posts[0].pubDate}</p>
        </div>
       </div>
      </div>
@@ -120,9 +125,10 @@ export default function Blog() {
     </div>
 
     <div className='flex flex-wrap justify-center gap-[3.5rem]'>
-     {blogPosts.map((post) => (
-      <BlogCard key={post.id} post={post} />
-     ))}
+     {posts.map((post) => {
+      const { imgSrc } = extractImageAndExcerpt(post['content:encoded']);
+      return <BlogCard key={post.guid} post={post} imgSrc={imgSrc || ''} />;
+     })}{' '}
     </div>
    </Stack>
    <Footer />
