@@ -17,9 +17,11 @@ import Link from 'next/link';
 import { post1 } from '@/data/blog/home/blog-0001';
 import { post2 } from '@/data/blog/home/blog-0002';
 import { post3 } from '@/data/blog/home/blog-0003';
+import { post4 } from '@/data/blog/home/blog-0004';
+import { post5 } from '@/data/blog/home/blog-0005';
+import { post6 } from '@/data/blog/home/blog-0006';
 
-
-const blogPosts = post1.concat(post2, post3);
+const blogPosts = post1.concat(post2, post3, post4, post5, post6);
 
 export default function Blog() {
  const [active, setActive] = useState(0);
@@ -57,7 +59,7 @@ export default function Blog() {
      </div>
      <div className='flex flex-wrap items-center gap-[2rem] md:gap-[3rem] lg:gap-[3.5rem]'>
       <div className='flex-1 basis-[385px]'>
-       <Link href={`/blog/${featured[0].id}`}>
+       <Link href={`${featured[0].link}`} target='blank'>
         <img
          src={featured[0].imageLink}
          className='lg:w-full object-cover'

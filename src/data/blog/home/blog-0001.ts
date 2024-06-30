@@ -4,6 +4,7 @@ export const post1 = [
   author: 'Admin',
   datePublished: 'Aug 17, 2022',
   title: 'Cash-in App: Send Crypto, Receive Naira',
+  link: 'https://medium.com/@cash-in/cash-in-send-crypto-receive-naira-d8bcd0d77ea3',
   imageLink:
    'https://miro.medium.com/v2/resize:fit:720/format:webp/1*2bzJpGU1np-jRtmy1vIUiA.png',
   tag: 'Cash-in App is a mobile app service that enables users to easily and seamlessly convert their crypto into naira.',

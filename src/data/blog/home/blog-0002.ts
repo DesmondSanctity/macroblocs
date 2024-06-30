@@ -4,6 +4,7 @@ export const post2 = [
   author: 'Admin',
   datePublished: 'Dec 25, 2022',
   title: 'Top 5 things you can use Cash-in App for',
+  link: 'https://medium.com/@cash-in/top-5-things-you-can-use-cash-in-app-for-ef9d315580aa',
   imageLink:
    'https://miro.medium.com/v2/resize:fit:720/format:webp/1*GZp5y3UPi6poByWo2hwjZg.jpeg',
   tag: 'Converting your crypto into naira does not need to be a stressful, unsafe or difficult process.',

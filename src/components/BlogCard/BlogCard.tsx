@@ -11,6 +11,7 @@ export default function BlogCard({
   id: string;
   imageLink: string;
   title: string;
+  link: string;
   author: string;
   datePublished: string;
  };
@@ -18,7 +19,8 @@ export default function BlogCard({
  return (
   <div className='basis-[250px] md:basis-[30vw] lg:basis-[25vw] grow md:max-w-[350px] max-w-[400px] lg:max-w-[400px] flex flex-col gap-[1rem] lg:gap-[1.25rem] blog-card'>
    <Link
-    href={`/blog/${post?.id}`}
+    href={`${post?.link}`}
+    target='blank'
     className='flex flex-col gap-[1rem] lg:gap-[1.25rem] blog-card'
    >
     <div
