@@ -1,6 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
 /* eslint-disable react/no-unescaped-entities */
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import { useRouter } from 'next/router';
 import {
  Accordion,
@@ -21,7 +21,7 @@ import { processes } from '@/data/processes';
 import indicatorLeft from '@/assets/indicator-left.svg';
 import indicatorRight from '@/assets/indicator-right.svg';
 import quote from '@/assets/testimonial-quote.svg';
-import avatar from '@/assets/avatar.jpg';
+import user from '@/assets/user.jpg';
 import arrowRight from '@/assets/arrow-right-button.svg';
 import arrowLeft from '@/assets/arrow-left-button.svg';
 import { infoStats } from '@/data/info-stats';
