@@ -19,7 +19,7 @@ export const extractHeadings = (htmlContent: string): Heading[] => {
     const text = node.children ? node.children[0].data || '' : '';
     headings.push({ id, text, level });
    }
-   return convertNodeToElement(node, index, (children) => {
+   return convertNodeToElement(node, index, (children: any) => {
     return children;
    });
   }
