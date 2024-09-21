@@ -18,7 +18,7 @@
     "clsx": "^2.1.0",
     "eslint": "8.48.0",
     "eslint-config-next": "13.4.19",
-    "express": "^4.19.2",
+    "express": "^4.20.0",
     "framer-motion": "^11.1.7",
     "mini-svg-data-uri": "^1.4.4",
     "next": "14.1.1",
