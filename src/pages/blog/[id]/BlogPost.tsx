@@ -1,5 +1,5 @@
 /* eslint-disable @next/next/no-img-element */
-import React, { useEffect, useState } from 'react';
+import React, { useState } from 'react';
 import { useRouter } from 'next/router';
 import ReactHtmlParser from 'react-html-parser';
 import {
@@ -11,17 +11,14 @@ import {
  BlogCard,
  AnimatedButton,
 } from '@/components';
-import user from '@/assets/user.jpg';
+import user from '@/assets/cash-in-logo.svg';
 import { useBlog } from '@/context/BlogContext';
-import { extractHeadings, extractImageAndExcerpt } from '@/utils/extract';
+import { extractImageAndExcerpt } from '@/utils/extract';
 
 
 const BlogPost: React.FC = () => {
  const { posts } = useBlog();
  const router = useRouter();
- const [headings, setHeadings] = useState<
-  { id: string; text: string; level: number }[]
- >([]);
  const { id } = router.query;
  const post = posts.find((p) => p.guid === id);
 
@@ -58,18 +55,18 @@ const BlogPost: React.FC = () => {
       <img
        src={user.src}
        alt=''
-       className='w-[3.5rem] rounded-full'
+       className='w-[6.5rem] rounded-full'
        style={{
         aspectRatio: '1/1',
-        objectFit: 'cover',
+        objectFit: 'contain',
         objectPosition: 'center',
        }}
       />
       <div>
-       <h4 className='text-[1.25rem] md:text-[1.5rem] font-bold text-grey'>
+       <h4 className='text-[1.25rem] md:text-[1.5rem] font-bold text-grey ml-4'>
         {post?.creator}
        </h4>
-       <p className='text-sm md:text-base text-subtlest'>Author</p>
+       <p className='text-sm md:text-base text-subtlest ml-4'>Author</p>
       </div>
      </div>
      <div className='py-[3rem] md:py-[5rem] lg:py-[7.5rem] flex flex-wrap gap-[3.5rem]'>

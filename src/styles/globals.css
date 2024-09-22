@@ -144,10 +144,22 @@ body {
 }
 
 .medium-content a {
-  color: #1a0dab;
+  color: #196EEC;
   text-decoration: none;
 }
 
 .medium-content a:hover {
   text-decoration: underline;
+}
+
+.medium-content blockquote {
+  border-left: 4px solid #ccc;
+  padding-left: 1em;
+  color: #666;
+  font-style: italic;
+}
+
+.medium-content ul, .medium-content ol {
+  margin-top: 1em;
+  margin-bottom: 1em;
 }

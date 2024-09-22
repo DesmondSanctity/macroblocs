@@ -8,7 +8,7 @@ import { footerLinks } from '@/data/footer-links';
 import Input from '../Input';
 
 export default function Footer() {
-	return (
+ return (
   <footer className='bg-primary lg:pt-[5rem]'>
    <Stack
     variant='container'
@@ -18,7 +18,7 @@ export default function Footer() {
     <img src={logo.src} className='w-[8.9rem]' alt='' />
     <Stack className='items-center gap-[1.25rem]'>
      {socials.map((e) => (
-      <Link href={e.link} key={Math.random()}>
+      <Link href={e.link} target='blank' key={Math.random()}>
        <img src={e.logo.src} alt='' />
       </Link>
      ))}
